@@ -8,20 +8,21 @@
 
 [Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/certificate/SFYGSD9Z72WV)
 
-https://www.coursera.org/account/accomplishments/certificate/ZTCN3ZVCCJ6G
+[Blockchain Platforms](https://www.coursera.org/account/accomplishments/certificate/ZTCN3ZVCCJ6G)
 
-https://www.coursera.org/account/accomplishments/certificate/54G873CKKXN6
+[Convolutional Neural Networks](https://www.coursera.org/account/accomplishments/certificate/54G873CKKXN6)
 
-https://www.coursera.org/account/accomplishments/certificate/9RCZZBJ6HN8Y
+[Sequence Models](https://www.coursera.org/account/accomplishments/certificate/9RCZZBJ6HN8Y)
 
-https://www.coursera.org/account/accomplishments/certificate/W7CQNQHEPVHC
+[Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization](https://www.coursera.org/account/accomplishments/certificate/W7CQNQHEPVHC)
 
-https://www.coursera.org/account/accomplishments/certificate/GSU4YQS2BNC5
+[Programming for Everybody](https://www.coursera.org/account/accomplishments/certificate/GSU4YQS2BNC5)
 
-https://www.coursera.org/account/accomplishments/certificate/U4W75NHJZHT5
+[Python Data Structures](https://www.coursera.org/account/accomplishments/certificate/U4W75NHJZHT5)
 
-https://www.coursera.org/account/accomplishments/certificate/D5VP4WP8GKK3
+[Using Databases with Python](https://www.coursera.org/account/accomplishments/certificate/D5VP4WP8GKK3)
 
-https://www.coursera.org/account/accomplishments/certificate/3PLJPNKSCNGQ
+[Capstone: Retrieving, Processing, and Visualizing
+Data with Python](https://www.coursera.org/account/accomplishments/certificate/3PLJPNKSCNGQ)
 
-https://www.coursera.org/account/accomplishments/certificate/DSNE9JWEXN4J
+[Using Python to Access Web Data](https://www.coursera.org/account/accomplishments/certificate/DSNE9JWEXN4J)
